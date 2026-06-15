@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Pranitha Devarakonda</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      /* Dark Theme Design Tokens consistent with Portfolio */
+      --bg-color: #0a192f;
+      --bg-navy-light: #112240;
+      --bg-navy-lightest: #233554;
+      --text-color-primary: #ccd6f6;
+      --text-color-secondary: #a8b2d1;
+      --text-color-muted: #8892b0;
+      --accent-color: #64ffda;
+      --accent-color-tint: rgba(100, 255, 218, 0.1);
+      
+      --font-sans: 'Inter', sans-serif;
+      --font-mono: 'Fira Code', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color-secondary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    /* Print/Nav Bar */
+    .print-bar {
+      max-width: 800px;
+      margin: 0 auto 25px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back-btn {
+      color: var(--text-color-primary);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--text-color-muted);
+      padding: 8px 16px;
+      border-radius: 4px;
+      transition: all 0.2s ease;
+      font-family: var(--font-mono);
+    }
+
+    .back-btn:hover {
+      color: var(--accent-color);
+      border-color: var(--accent-color);
+      background-color: var(--accent-color-tint);
+    }
+
+    .btn-print {
+      background-color: transparent;
+      color: var(--accent-color);
+      border: 1px solid var(--accent-color);
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+    }
+
+    .btn-print:hover {
+      background-color: var(--accent-color-tint);
+      transform: translateY(-1px);
+    }
+
+    /* Resume Container Card */
+    .resume-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: var(--bg-navy-light);
+      border: 1px solid var(--bg-navy-lightest);
+      border-radius: 6px;
+      padding: 40px;
+      box-shadow: 0 15px 35px rgba(2, 12, 27, 0.7);
+    }
+
+    /* Header styling */
+    header {
+      border-bottom: 1px solid var(--bg-navy-lightest);
+      padding-bottom: 24px;
+      margin-bottom: 30px;
+    }
+
+    .name {
+      font-size: 36px;
+      color: var(--text-color-primary);
+      font-weight: 700;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .title {
+      font-size: 15px;
+      color: var(--accent-color);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+      font-family: var(--font-mono);
+    }
+
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 13px;
+      color: var(--text-color-muted);
+      font-weight: 500;
+    }
+
+    .contact-info a {
+      color: var(--text-color-secondary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-info a:hover {
+      color: var(--accent-color);
+    }
+
+    /* Section layout */
+    section {
+      margin-bottom: 35px;
+    }
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-color-primary);
+      border-bottom: 1px solid var(--bg-navy-lightest);
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Education & Experience Items */
+    .item {
+      margin-bottom: 24px;
+    }
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+      gap: 15px;
+    }
+
+    .item-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-color-primary);
+    }
+
+    .item-title span {
+      color: var(--accent-color);
+      font-weight: 500;
+    }
+
+    .item-date {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent-color);
+      font-weight: 500;
+    }
+
+    .item-subtitle {
+      font-size: 13.5px;
+      color: var(--text-color-secondary);
+      margin-bottom: 10px;
+      font-style: italic;
+    }
+
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    li {
+      font-size: 13.5px;
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 8px;
+      color: var(--text-color-secondary);
+    }
+
+    li::before {
+      content: "▹";
+      color: var(--accent-color);
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px 30px;
+    }
+
+    @media (max-width: 600px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .skill-cat {
+      font-size: 13.5px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .skill-cat strong {
+      color: var(--text-color-primary);
+      font-size: 13.5px;
+      min-width: 90px;
+    }
+
+    .skill-cat span {
+      color: var(--text-color-secondary);
+    }
+
+    /* Print media overrides */
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        color: #111111 !important;
+        padding: 0;
+      }
+
+      .resume-container {
+        border: none;
+        padding: 0;
+        box-shadow: none;
+        background-color: #ffffff !important;
+        color: #111111 !important;
+        max-width: 100%;
+      }
+
+      .print-bar {
+        display: none;
+      }
+
+      .name {
+        color: #000000 !important;
+      }
+
+      .title {
+        color: #006666 !important; /* Muted darker teal for print */
+      }
+
+      .section-title {
+        color: #000000 !important;
+        border-bottom-color: #000000 !important;
+        border-bottom-width: 1px;
+      }
+
+      .item-title {
+        color: #000000 !important;
+      }
+
+      .item-title span {
+        color: #333333 !important;
+      }
+
+      .item-date {
+        color: #000000 !important;
+      }
+
+      .item-subtitle, .contact-info, .skill-cat span {
+        color: #333333 !important;
+      }
+
+      li {
+        color: #222222 !important;
+      }
+
+      li::before {
+        content: "•" !important;
+        color: #000000 !important;
+      }
+
+      .skill-cat strong {
+        color: #000000 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar">
+    <a href="../index.html" class="back-btn">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      Back to Portfolio
+    </a>
+    <button onclick="window.print()" class="btn-print">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+      Print / PDF
+    </button>
+  </div>
+
+  <div class="resume-container">
+    
+    <header>
+      <h1 class="name">Pranitha Devarakonda</h1>
+      <div class="title">Full Stack Developer | AI & ML Enthusiast</div>
+      <div class="contact-info">
+        <span>📧 <a href="mailto:pranithadevarakonda26@gmail.com">pranithadevarakonda26@gmail.com</a></span>
+        <span>📱 <a href="tel:+918790403422">+91 87904 03422</a></span>
+        <span>🔗 <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+        <span>💻 <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2 class="section-title">Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Anil Neerukonda Institute of Technology & Sciences (ANITS)</div>
+          <div class="item-date">Graduation: 2027</div>
+        </div>
+        <div class="item-subtitle">Bachelor of Technology in Information Technology</div>
+        <ul>
+          <li>Cumulative Grade Point Average (CGPA): <strong>8.7 / 10.0</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Experience</h2>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Full Stack Web Developer Intern <span>@ Krify Software Technologies</span></div>
+          <div class="item-date">2026 – Present</div>
+        </div>
+        <div class="item-subtitle">Krify Software Technologies Private Limited</div>
+        <ul>
+          <li>Developed and maintained full-stack web applications using MongoDB, Express.js, React.js, and Node.js.</li>
+          <li>Built and optimized REST APIs and integrated frontend applications with backend architectures.</li>
+          <li>Improved application layouts, UI responsiveness, and overall cross-device user experience.</li>
+          <li>Implemented secure session management and role-based user authentication using JWT.</li>
+          <li>Collaborated closely within development teams to align goals and deploy robust software.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Projects</h2>
+      
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">BioMatch – AI-Based Stem Cell Donor Matching System</div>
+          <div class="item-date">MERN Stack, Python, XGBoost</div>
+        </div>
+        <ul>
+          <li>Developed an end-to-end AI platform predicting donor compatibility with patients using machine learning models.</li>
+          <li>Implemented robust pairing logic to search, identify, and notify matches dynamically.</li>
+          <li>Built secure donor profiles and patient databases utilizing MongoDB and Express.js APIs.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Automatic Question Paper Generator</div>
+          <div class="item-date">HTML, CSS, JS, Node, Express, MongoDB</div>
+        </div>
+        <ul>
+          <li>Created an administrative tool for institutions to automatically output question sheets based on marker weights and difficulty.</li>
+          <li>Built dynamic management UI for question repositories and integrated high-speed PDF generation mechanisms.</li>
+          <li>Secured dashboard panels via JWT authorization tokens for different faculty roles.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-cat">
+          <strong>Languages:</strong>
+          <span>Java, Python, C, C++, SQL, JavaScript</span>
+        </div>
+        <div class="skill-cat">
+          <strong>Frontend:</strong>
+          <span>HTML, CSS, React.js</span>
+        </div>
+        <div class="skill-cat">
+          <strong>Backend:</strong>
+          <span>Node.js, Express.js</span>
+        </div>
+        <div class="skill-cat">
+          <strong>Databases:</strong>
+          <span>MongoDB, PostgreSQL</span>
+        </div>
+        <div class="skill-cat">
+          <strong>Tools:</strong>
+          <span>Git, GitHub, VS Code, Postman</span>
+        </div>
+        <div class="skill-cat">
+          <strong>Concepts:</strong>
+          <span>REST APIs, Machine Learning, AI</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Key Achievements</h2>
+      <ul>
+        <li>Maintained a highly competitive academic record of 8.7 CGPA in B.Tech Information Technology at ANITS.</li>
+        <li>Active problem solver on LeetCode focusing on algorithmic and logical optimizations.</li>
+        <li>Built, trained, and integrated functional AI predictive classifiers (XGBoost) into MERN web platforms.</li>
+      </ul>
+    </section>
+
+  </div>
+
+</body>
+</html>

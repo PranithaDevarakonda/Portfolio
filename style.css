@@ -1,0 +1,849 @@
+/* -------------------------------------------------------------
+   DEVELOPER PORTFOLIO DESIGN SYSTEM & VARIABLES
+   Inspired by Brittany Chiang's portfolio design
+   ------------------------------------------------------------- */
+:root {
+  /* Color Tokens */
+  --bg-color: #0a192f;
+  --bg-navy-light: #112240;
+  --bg-navy-lightest: #233554;
+  --text-color-primary: #ccd6f6;
+  --text-color-secondary: #a8b2d1;
+  --text-color-muted: #8892b0;
+  --accent-color: #64ffda;
+  --accent-color-tint: rgba(100, 255, 218, 0.1);
+  --border-color: rgba(100, 255, 218, 0.1);
+  
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'Fira Code', 'SF Mono', Monaco, Consolas, monospace;
+
+  /* Transitions */
+  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-fast: all 0.2s ease;
+  
+  /* Scroll behavior */
+  scroll-behavior: smooth;
+}
+
+/* Global Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color-muted);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-navy-lightest);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-color-muted);
+}
+
+/* Scroll Progress Bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background-color: var(--accent-color);
+  z-index: 1000;
+  width: 0%;
+  transition: width 0.1s ease;
+}
+
+/* Layout Wrapper */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.layout-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+@media (min-width: 1024px) {
+  .layout-grid {
+    grid-template-columns: 45% 55%;
+    gap: 50px;
+  }
+}
+
+/* -------------------------------------------------------------
+   LEFT SIDEBAR (Fixed/Sticky on Desktop)
+   ------------------------------------------------------------- */
+.sidebar {
+  padding: 60px 0 0 0;
+}
+
+@media (min-width: 1024px) {
+  .sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    padding: 100px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}
+
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.sidebar-info {
+  margin-bottom: 30px;
+}
+
+.sidebar-info .name {
+  font-size: clamp(36px, 5vw, 48px);
+  font-weight: 700;
+  color: var(--text-color-primary);
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.sidebar-info .name a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.sidebar-info .name a:hover {
+  color: var(--accent-color);
+}
+
+.sidebar-info .role {
+  font-size: clamp(18px, 3vw, 20px);
+  font-weight: 500;
+  color: var(--text-color-secondary);
+  margin-bottom: 15px;
+}
+
+.sidebar-info .tagline {
+  font-size: 15px;
+  max-width: 320px;
+  color: var(--text-color-muted);
+  line-height: 1.5;
+}
+
+/* Navigation Menu */
+.nav {
+  display: none;
+  margin-top: 50px;
+}
+
+@media (min-width: 1024px) {
+  .nav {
+    display: block;
+  }
+}
+
+.nav-list {
+  list-style: none;
+}
+
+.nav-item {
+  margin-bottom: 12px;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text-color-muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  padding: 8px 0;
+  transition: var(--transition-fast);
+}
+
+.nav-indicator {
+  width: 30px;
+  height: 1px;
+  background-color: var(--text-color-muted);
+  margin-right: 16px;
+  transition: var(--transition-smooth);
+}
+
+.nav-text {
+  transition: var(--transition-smooth);
+}
+
+.nav-link:hover, .nav-link.active {
+  color: var(--text-color-primary);
+}
+
+.nav-link:hover .nav-indicator, .nav-link.active .nav-indicator {
+  width: 60px;
+  background-color: var(--accent-color);
+}
+
+.nav-link:hover .nav-text, .nav-link.active .nav-text {
+  transform: translateX(5px);
+}
+
+/* Sidebar Footer / Socials */
+.sidebar-footer {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (min-width: 1024px) {
+  .sidebar-footer {
+    margin-top: auto;
+  }
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.social-links a {
+  color: var(--text-color-muted);
+  transition: var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-links a:hover {
+  color: var(--accent-color);
+  transform: translateY(-3px);
+}
+
+.social-links svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* Resume Box */
+.resume-container {
+  margin-top: 10px;
+}
+
+.btn-resume {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--accent-color);
+  color: var(--accent-color);
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  background-color: transparent;
+  transition: var(--transition-fast);
+}
+
+.btn-resume:hover {
+  background-color: var(--accent-color-tint);
+  transform: translateY(-2px);
+}
+
+/* -------------------------------------------------------------
+   RIGHT COLUMN (Content Feed)
+   ------------------------------------------------------------- */
+.content-feed {
+  padding: 40px 0;
+}
+
+@media (min-width: 1024px) {
+  .content-feed {
+    padding: 100px 0;
+  }
+}
+
+.section {
+  padding: 60px 0;
+  scroll-margin-top: 100px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-color-primary);
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  height: 1px;
+  flex-grow: 1;
+  background-color: var(--bg-navy-lightest);
+}
+
+/* Standard Paragraphs & Typography */
+p {
+  color: var(--text-color-secondary);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+strong {
+  color: var(--text-color-primary);
+}
+
+/* About Section Specifics */
+.interest-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 15px;
+  margin-top: 20px;
+  margin-bottom: 25px;
+  list-style: none;
+}
+
+.interest-item {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--text-color-secondary);
+  display: flex;
+  align-items: center;
+}
+
+.interest-item::before {
+  content: "▹";
+  color: var(--accent-color);
+  font-size: 14px;
+  margin-right: 8px;
+  line-height: 1;
+}
+
+.goal-box {
+  background-color: var(--bg-navy-light);
+  border-left: 2px solid var(--accent-color);
+  padding: 16px 20px;
+  border-radius: 0 4px 4px 0;
+  margin-top: 25px;
+}
+
+.goal-box h4 {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  letter-spacing: 0.1em;
+}
+
+.goal-box p {
+  margin-bottom: 0;
+  font-size: 14.5px;
+  color: var(--text-color-secondary);
+}
+
+/* -------------------------------------------------------------
+   EXPERIENCE SECTION (Timeline/Card List)
+   ------------------------------------------------------------- */
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.experience-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 6px;
+  transition: var(--transition-smooth);
+  border: 1px solid transparent;
+}
+
+@media (min-width: 640px) {
+  .experience-card {
+    grid-template-columns: 25% 75%;
+    gap: 20px;
+  }
+}
+
+.experience-card:hover {
+  background-color: var(--bg-navy-light);
+  border-color: var(--border-color);
+  box-shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+  transform: translateY(-3px);
+}
+
+.exp-date {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding-top: 4px;
+}
+
+.exp-content .role-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-color-primary);
+  margin-bottom: 5px;
+}
+
+.exp-content .company {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.exp-content .company:hover {
+  border-bottom: 1px solid var(--accent-color);
+}
+
+.exp-bullets {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.exp-bullets li {
+  font-size: 13.5px;
+  position: relative;
+  padding-left: 15px;
+  margin-bottom: 8px;
+  color: var(--text-color-secondary);
+}
+
+.exp-bullets li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: var(--accent-color);
+}
+
+/* -------------------------------------------------------------
+   PROJECTS SECTION (Brittany Chiang Style)
+   ------------------------------------------------------------- */
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  border-radius: 6px;
+  background-color: var(--bg-navy-light);
+  border: 1px solid var(--border-color);
+  transition: var(--transition-smooth);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 30px -15px rgba(2, 12, 27, 0.7);
+  border-color: rgba(100, 255, 218, 0.3);
+}
+
+.project-card:hover .project-title {
+  color: var(--accent-color);
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.project-icon {
+  color: var(--accent-color);
+}
+
+.project-icon svg {
+  width: 35px;
+  height: 35px;
+}
+
+.project-links-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.project-links-icons a {
+  color: var(--text-color-muted);
+  transition: var(--transition-fast);
+}
+
+.project-links-icons a:hover {
+  color: var(--accent-color);
+}
+
+.project-links-icons svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.project-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-color-primary);
+  margin-bottom: 8px;
+  transition: var(--transition-fast);
+}
+
+.project-desc {
+  font-size: 14px;
+  color: var(--text-color-secondary);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.project-features {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.project-features li {
+  font-size: 13px;
+  position: relative;
+  padding-left: 15px;
+  margin-bottom: 6px;
+  color: var(--text-color-muted);
+}
+
+.project-features li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: var(--accent-color);
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tech-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent-color);
+  background-color: var(--accent-color-tint);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.project-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.btn-project {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 6px 12px;
+  border: 1px solid var(--text-color-muted);
+  color: var(--text-color-secondary);
+  border-radius: 4px;
+  transition: var(--transition-fast);
+}
+
+.btn-project:hover {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+  background-color: var(--accent-color-tint);
+}
+
+.btn-project svg {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+/* -------------------------------------------------------------
+   SKILLS SECTION (Modern Chips Grid)
+   ------------------------------------------------------------- */
+.skills-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.skills-category {
+  background-color: var(--bg-navy-light);
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  border-radius: 6px;
+  transition: var(--transition-smooth);
+}
+
+.skills-category:hover {
+  border-color: rgba(100, 255, 218, 0.2);
+}
+
+.skills-cat-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-color-primary);
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-chip {
+  font-size: 13px;
+  color: var(--text-color-secondary);
+  background-color: var(--bg-navy-lightest);
+  padding: 6px 14px;
+  border-radius: 4px;
+  transition: var(--transition-fast);
+  border: 1px solid transparent;
+}
+
+.skill-chip:hover {
+  color: var(--accent-color);
+  background-color: var(--bg-color);
+  border-color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+/* -------------------------------------------------------------
+   ACHIEVEMENTS SECTION (Highlight Grid)
+   ------------------------------------------------------------- */
+.achievements-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+@media (min-width: 640px) {
+  .achievements-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.achievement-card {
+  background-color: var(--bg-navy-light);
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  border-radius: 6px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  transition: var(--transition-smooth);
+}
+
+.achievement-card:hover {
+  border-color: rgba(100, 255, 218, 0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px -10px rgba(2, 12, 27, 0.5);
+}
+
+.ach-icon {
+  color: var(--accent-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.ach-icon svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.ach-text {
+  font-size: 14px;
+  color: var(--text-color-secondary);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* -------------------------------------------------------------
+   CONTACT SECTION
+   ------------------------------------------------------------- */
+.contact-box {
+  background-color: var(--bg-navy-light);
+  border: 1px solid var(--border-color);
+  padding: 35px 24px;
+  border-radius: 6px;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-box .headline {
+  font-size: clamp(24px, 4vw, 32px);
+  color: var(--text-color-primary);
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.contact-box p {
+  font-size: 14.5px;
+  color: var(--text-color-secondary);
+  margin-bottom: 30px;
+}
+
+.contact-info-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.contact-detail {
+  font-size: 14px;
+  color: var(--text-color-muted);
+}
+
+.contact-detail a {
+  color: var(--text-color-primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: var(--transition-fast);
+}
+
+.contact-detail a:hover {
+  color: var(--accent-color);
+}
+
+.contact-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--accent-color);
+  color: var(--accent-color);
+  background-color: transparent;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+.btn-contact:hover {
+  background-color: var(--accent-color-tint);
+  transform: translateY(-2px);
+}
+
+.btn-contact svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+/* -------------------------------------------------------------
+   FOOTER (Minimal Credits)
+   ------------------------------------------------------------- */
+.footer {
+  padding: 40px 0 20px 0;
+  text-align: center;
+  border-top: 1px solid var(--bg-navy-lightest);
+  margin-top: 40px;
+}
+
+.footer-text {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-color-muted);
+  line-height: 1.6;
+}
+
+.footer-text a {
+  color: var(--text-color-secondary);
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+.footer-text a:hover {
+  color: var(--accent-color);
+}
+
+/* -------------------------------------------------------------
+   FADE-IN ANIMATIONS (Scroll triggered)
+   ------------------------------------------------------------- */
+.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s cubic-bezier(0.25, 0.8, 0.25, 1), transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

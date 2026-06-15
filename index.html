@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranitha Devarakonda | Full Stack Developer</title>
+  
+  <!-- SEO Optimization -->
+  <meta name="description" content="Portfolio of Pranitha Devarakonda, a Full Stack Web Developer and AI/ML enthusiast specializing in MERN stack, Python, and scalable applications. Undergrad at ANITS (CGPA 8.7).">
+  <meta name="keywords" content="Pranitha Devarakonda, Full Stack Developer, MERN Stack, AI, Machine Learning, Web Developer Portfolio, ANITS, Krify, Software Engineer Intern">
+  <meta name="author" content="Pranitha Devarakonda">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pranitha Devarakonda | Full Stack Developer">
+  <meta property="og:description" content="I build scalable web applications and AI-powered solutions. Explore my projects and experience.">
+  <meta property="og:image" content="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%230a192f%22/><text y=%22.9em%22 font-size=%2280%22 font-family=%22serif%22 fill=%22%2364ffda%22>P</text></svg>">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22 font-family=%22serif%22 fill=%22%2364ffda%22>P</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Primary Layout Container -->
+  <div class="container">
+    <div class="layout-grid">
+      
+      <!-- Left Sidebar (Fixed/Sticky on Desktop) -->
+      <header class="sidebar">
+        <div class="sidebar-content">
+          <div class="sidebar-info">
+            <h1 class="name"><a href="#about" id="about-heading-link">Pranitha Devarakonda</a></h1>
+            <h2 class="role">Full Stack Developer</h2>
+            <p class="tagline">I build scalable web applications and AI-powered solutions.</p>
+            
+            <!-- Navigation Menu -->
+            <nav class="nav" aria-label="Main Navigation">
+              <ul class="nav-list">
+                <li class="nav-item">
+                  <a href="#about" class="nav-link active" id="nav-about">
+                    <span class="nav-indicator"></span>
+                    <span class="nav-text">About</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#experience" class="nav-link" id="nav-experience">
+                    <span class="nav-indicator"></span>
+                    <span class="nav-text">Experience</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#projects" class="nav-link" id="nav-projects">
+                    <span class="nav-indicator"></span>
+                    <span class="nav-text">Projects</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#skills" class="nav-link" id="nav-skills">
+                    <span class="nav-indicator"></span>
+                    <span class="nav-text">Skills</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#contact" class="nav-link" id="nav-contact">
+                    <span class="nav-indicator"></span>
+                    <span class="nav-text">Contact</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+
+          <!-- Socials and Resume -->
+          <div class="sidebar-footer">
+            <div class="social-links">
+              <!-- GitHub -->
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" id="social-github">
+                <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" id="social-linkedin">
+                <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <!-- LeetCode -->
+              <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" id="social-leetcode">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.102 17.93l-2.69 2.607c-.466.451-1.111.696-1.744.696a2.285 2.285 0 0 1-1.744-.696L3.666 14.38a2.235 2.235 0 0 1 0-3.287l6.258-6.155a2.284 2.284 0 0 1 1.744-.696c.634 0 1.28.245 1.744.696l2.69 2.63c.784.766.784 2.01 0 2.776a1.914 1.914 0 0 1-2.69 0l-2.126-2.078a.428.428 0 0 0-.612 0l-4.576 4.5a.442.442 0 0 0 0 .633l4.576 4.498a.428.428 0 0 0 .612 0l2.126-2.078a1.914 1.914 0 0 1 2.69 0c.783.766.783 2.01 0 2.776zM22.217 10.42a1.978 1.978 0 0 1 0 2.853l-2.002 2.008a1.914 1.914 0 0 1-2.69 0c-.783-.767-.783-2.01 0-2.777l2.002-2.008a1.978 1.978 0 0 1 2.69 0z"/></svg>
+              </a>
+              <!-- Email -->
+              <a href="mailto:pranithadevarakonda26@gmail.com" aria-label="Email" id="social-email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </a>
+            </div>
+            <div class="resume-container">
+              <a href="assets/resume.html" target="_blank" rel="noopener noreferrer" class="btn-resume" id="sidebar-resume-link">
+                <span>View Full Resume</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Right Column Scrollable Content Feed -->
+      <main class="content-feed">
+        
+        <!-- About Section -->
+        <section id="about" class="section fade-up">
+          <h3 class="section-title">01. About Me</h3>
+          <p>
+            I'm an Information Technology undergraduate student at <strong>ANITS</strong> (Anil Neerukonda Institute of Technology & Sciences) with a CGPA of <strong>8.7</strong>.
+          </p>
+          <p>
+            I am highly passionate about <strong>Full Stack Development</strong>, <strong>Artificial Intelligence</strong>, and <strong>Machine Learning</strong>. I love designing and building real-world software solutions that are clean, performant, and scale efficiently.
+          </p>
+          <p>
+            I enjoy developing scalable web applications using the <strong>MERN stack</strong> and integrating AI models into web layers to solve practical, complex problems.
+          </p>
+          
+          <p>My core interests include:</p>
+          <ul class="interest-list">
+            <li class="interest-item">Full Stack Development</li>
+            <li class="interest-item">Artificial Intelligence</li>
+            <li class="interest-item">Machine Learning</li>
+            <li class="interest-item">Problem Solving</li>
+            <li class="interest-item">Open Source</li>
+          </ul>
+
+          <div class="goal-box">
+            <h4>Current Goal</h4>
+            <p>To become a skilled Software Engineer and contribute to impactful technology products that push boundaries.</p>
+          </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section fade-up">
+          <h3 class="section-title">02. Experience</h3>
+          
+          <div class="experience-list">
+            <!-- Krify Internship Card -->
+            <div class="experience-card" id="exp-krify">
+              <div class="exp-date">2026 – Present</div>
+              <div class="exp-content">
+                <h4 class="role-title">
+                  Full Stack Web Developer Intern @ 
+                  <a href="https://krify.co" target="_blank" rel="noopener noreferrer" class="company" id="link-company-krify">
+                    Krify Software Technologies
+                  </a>
+                </h4>
+                <ul class="exp-bullets">
+                  <li>Developed and maintained full-stack web applications using MongoDB, Express.js, React.js, and Node.js.</li>
+                  <li>Built robust REST APIs and integrated frontend modules with backend database pipelines.</li>
+                  <li>Improved overall UI responsiveness and cross-device user experience for smoother workflows.</li>
+                  <li>Implemented secure session management and role-based user authentication using JWT.</li>
+                  <li>Collaborated closely with development teams inside an Agile pipeline to deliver scalable products.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section fade-up">
+          <h3 class="section-title">03. Featured Projects</h3>
+          
+          <div class="projects-list">
+            
+            <!-- Project 1: BioMatch -->
+            <div class="project-card" id="project-biomatch">
+              <div class="project-header">
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                </div>
+                <div class="project-links-icons">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" id="project-biomatch-gh">
+                    <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  </a>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Live Demo" id="project-biomatch-demo">
+                    <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+              
+              <h4 class="project-title">BioMatch – AI-Based Stem Cell Donor Matching System</h4>
+              <p class="project-desc">
+                Developed an AI-powered stem cell donor matching platform that predicts biological compatibility between donors and patients using machine learning models, instantly filtering matches.
+              </p>
+              
+              <ul class="project-features">
+                <li>AI compatibility prediction using biological factors</li>
+                <li>Secure donor database with indexing for quick lookups</li>
+                <li>Automated matching algorithm running on back-end triggers</li>
+                <li>Full-stack responsive design and management dashboard</li>
+              </ul>
+              
+              <div class="project-tech">
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express.js</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">XGBoost</span>
+              </div>
+              
+              <div class="project-buttons">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-project" id="btn-biomatch-github">
+                  <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  GitHub
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-project" id="btn-biomatch-demo">
+                  <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+
+            <!-- Project 2: Question Paper Generator -->
+            <div class="project-card" id="project-qpaper">
+              <div class="project-header">
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                </div>
+                <div class="project-links-icons">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" id="project-qpaper-gh">
+                    <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  </a>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Live Demo" id="project-qpaper-demo">
+                    <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                </div>
+              </div>
+              
+              <h4 class="project-title">Automatic Question Paper Generator</h4>
+              <p class="project-desc">
+                Built a web-based educational productivity system that automatically generates test question papers based on subject parameters, marks weighting, and difficulty level coefficients.
+              </p>
+              
+              <ul class="project-features">
+                <li>Dynamic question database management panel</li>
+                <li>Automated PDF compiler and print generator</li>
+                <li>Secure JWT role authentication for faculty members</li>
+                <li>Clean administrative supervisor dashboard</li>
+              </ul>
+              
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express.js</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+              
+              <div class="project-buttons">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-project" id="btn-qpaper-github">
+                  <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  GitHub
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-project" id="btn-qpaper-demo">
+                  <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section fade-up">
+          <h3 class="section-title">04. Technical Skills</h3>
+          
+          <div class="skills-grid">
+            <!-- Languages -->
+            <div class="skills-category">
+              <h4 class="skills-cat-title">Languages</h4>
+              <div class="skills-list">
+                <span class="skill-chip">Java</span>
+                <span class="skill-chip">Python</span>
+                <span class="skill-chip">C</span>
+                <span class="skill-chip">C++</span>
+                <span class="skill-chip">SQL</span>
+                <span class="skill-chip">JavaScript</span>
+              </div>
+            </div>
+
+            <!-- Frontend -->
+            <div class="skills-category">
+              <h4 class="skills-cat-title">Frontend</h4>
+              <div class="skills-list">
+                <span class="skill-chip">HTML</span>
+                <span class="skill-chip">CSS</span>
+                <span class="skill-chip">React.js</span>
+              </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="skills-category">
+              <h4 class="skills-cat-title">Backend</h4>
+              <div class="skills-list">
+                <span class="skill-chip">Node.js</span>
+                <span class="skill-chip">Express.js</span>
+              </div>
+            </div>
+
+            <!-- Database -->
+            <div class="skills-category">
+              <h4 class="skills-cat-title">Database</h4>
+              <div class="skills-list">
+                <span class="skill-chip">MongoDB</span>
+                <span class="skill-chip">PostgreSQL</span>
+              </div>
+            </div>
+
+            <!-- Tools -->
+            <div class="skills-category">
+              <h4 class="skills-cat-title">Tools & Environment</h4>
+              <div class="skills-list">
+                <span class="skill-chip">Git</span>
+                <span class="skill-chip">GitHub</span>
+                <span class="skill-chip">VS Code</span>
+                <span class="skill-chip">Postman</span>
+              </div>
+            </div>
+
+            <!-- Concepts -->
+            <div class="skills-category">
+              <h4 class="skills-cat-title">Concepts</h4>
+              <div class="skills-list">
+                <span class="skill-chip">REST APIs</span>
+                <span class="skill-chip">Machine Learning</span>
+                <span class="skill-chip">Artificial Intelligence</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="section fade-up">
+          <h3 class="section-title">05. Key Highlights</h3>
+          
+          <div class="achievements-grid">
+            <!-- Academic -->
+            <div class="achievement-card">
+              <div class="ach-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+              </div>
+              <span class="ach-text">B.Tech Information Technology Student at ANITS</span>
+            </div>
+            
+            <!-- Score -->
+            <div class="achievement-card">
+              <div class="ach-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+              </div>
+              <span class="ach-text">Academic Performance: Cumulative CGPA of 8.7</span>
+            </div>
+            
+            <!-- LeetCode -->
+            <div class="achievement-card">
+              <div class="ach-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <span class="ach-text">Active LeetCode Solver (Data Structures & Algorithms)</span>
+            </div>
+            
+            <!-- MERN -->
+            <div class="achievement-card">
+              <div class="ach-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2C6.5 6.5 4.5 12 4.5 16.5c0 3 2.5 5.5 5.5 5.5 1.5 0 3-.5 4-1.5 1 1 2.5 1.5 4 1.5 3 0 5.5-2.5 5.5-5.5C23.5 12 21.5 6.5 12 2z"/></svg>
+              </div>
+              <span class="ach-text">MERN Stack Web Developer Intern</span>
+            </div>
+
+            <!-- AI/ML -->
+            <div class="achievement-card">
+              <div class="ach-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.9 0h-.1a2.5 2.5 0 0 1-4.9 0V4.5A2.5 2.5 0 0 1 4.5 2h5z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.9 0h.1a2.5 2.5 0 0 0 4.9 0V4.5A2.5 2.5 0 0 0 19.5 2h-5z"/></svg>
+              </div>
+              <span class="ach-text">AI/ML Web Integration Project Developer</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section fade-up">
+          <h3 class="section-title">06. Get In Touch</h3>
+          
+          <div class="contact-box">
+            <h4 class="headline">Let's Connect</h4>
+            <p>
+              I am currently seeking software engineering internships and developer opportunities. Feel free to reach out if you'd like to collaborate, discuss exciting projects, or review my credentials.
+            </p>
+            
+            <div class="contact-info-details">
+              <div class="contact-detail">
+                <span>Email: </span>
+                <a href="mailto:pranithadevarakonda26@gmail.com" id="contact-email-link">pranithadevarakonda26@gmail.com</a>
+              </div>
+              <div class="contact-detail">
+                <span>Phone: </span>
+                <a href="tel:+918790403422" id="contact-phone-link">+91 87904 03422</a>
+              </div>
+            </div>
+            
+            <div class="contact-buttons">
+              <a href="mailto:pranithadevarakonda26@gmail.com" class="btn-contact" id="btn-email-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                Send Email
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-contact" id="btn-linkedin-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-contact" id="btn-github-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+          <p class="footer-text">
+            Designed & Built by <a href="#about">Pranitha Devarakonda</a>.<br>
+            Inspired by <a href="https://brittanychiang.com" target="_blank" rel="noopener noreferrer">Brittany Chiang</a>.
+          </p>
+        </footer>
+
+      </main>
+      
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
